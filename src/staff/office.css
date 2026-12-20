@@ -1,0 +1,882 @@
+.office {
+  font-size: 14px;
+  color: #1a3250;
+  line-height: 1.55;
+  background: #f3f6fb;
+  min-height: 100dvh;
+  --side: 262px;
+  --line: #e1e8f1;
+}
+.office * {
+  min-width: 0;
+  scroll-margin-top: 92px;
+}
+.office h1,
+.office h2,
+.office h3 {
+  font-weight: 680;
+  color: #092c54;
+  letter-spacing: -0.025em;
+  line-height: 1.3;
+  margin: 0;
+  text-align: left;
+}
+.office h1 {
+  font-size: clamp(24px, 2vw, 32px);
+  margin: 6px 0 23px;
+}
+.office h2 {
+  font-size: 21px;
+}
+.office h3 {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.office small,
+.office p {
+  display: block;
+  color: #566b82;
+  font-weight: 450;
+  line-height: 1.6;
+}
+.office small {
+  font-size: 12px;
+}
+.office p {
+  white-space: pre-line;
+  margin: 6px 0;
+}
+.office .flow,
+.office .two,
+.office .three,
+.office .four,
+.office .workspace,
+.office .filters {
+  display: grid;
+  gap: 18px;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr);
+}
+.office .two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.office .three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.office .four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.office .workspace {
+  grid-template-columns: minmax(290px, 1fr) minmax(0, 2fr);
+}
+.office .filters {
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  align-items: end;
+  gap: 12px;
+}
+.office .box {
+  background: white;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 3px 12px #0e345006;
+}
+.office .line,
+.office .tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.office .line {
+  justify-content: space-between;
+}
+.office button:not(.btn, .refCopy) {
+  padding: 9px 14px;
+  border: 1px solid #d8e3f1;
+  border-radius: 10px;
+  background: #fff;
+  color: #114f95;
+  font-size: 13px;
+  font-weight: 600;
+  min-height: 42px;
+}
+.office button:not(:disabled):hover,
+.office .item:hover,
+.office .fresh {
+  background: #eaf3ff;
+}
+.office button.primary,
+.office .tools button.primary {
+  background: #124f98;
+  color: white;
+  border-color: #124f98;
+}
+.office button.primary:hover {
+  background: #09396e;
+}
+.office button.danger {
+  color: #af3232;
+}
+.office button:disabled {
+  opacity: 0.52;
+}
+.office input:not([type="checkbox"], [type="file"]),
+.office select,
+.office textarea {
+  font: inherit;
+  font-weight: 450;
+  font-size: 14px;
+  width: 100%;
+  min-height: 44px;
+  display: block;
+  background: #fff;
+  border: 1px solid #d3dfeb;
+  color: #173452;
+  border-radius: 9px;
+  padding: 9px 11px;
+  margin: 4px 0 0;
+  max-width: 100%;
+}
+.office label {
+  font-size: 13px;
+  font-weight: 600;
+  display: block;
+  color: #344e6d;
+}
+.office input[type="checkbox"] {
+  accent-color: var(--blue);
+  height: 18px;
+  width: 18px;
+  vertical-align: middle;
+}
+.office summary {
+  min-height: 44px;
+  justify-content: flex-start;
+  gap: 8px;
+  color: #174e8a;
+  font-size: 14px;
+  padding: 0;
+}
+.office .lab button {
+  display: block;
+  text-align: left;
+  width: 100%;
+  margin-top: 7px;
+}
+.office .lab {
+  margin-top: 23px;
+}
+.office .lab .tools button {
+  width: auto;
+}
+.office.entrance {
+  background:
+    linear-gradient(100deg, #06264cf5, #072c56bd),
+    url("/bdu.jpg") center/cover fixed;
+  padding: 5vh 12px;
+}
+.office.entrance > .box {
+  margin: auto;
+  max-width: 485px;
+  padding: clamp(18px, 4vw, 36px);
+  border-top: 4px solid #c6a052;
+}
+.office.entrance h1 {
+  margin: 26px 0 6px;
+}
+.office.entrance p.callout {
+  margin: 18px 0;
+}
+.office .password {
+  display: flex;
+  position: relative;
+  align-items: center;
+}
+.office .password button {
+  position: absolute;
+  right: 2px;
+  border: 0;
+  background: transparent;
+  bottom: 1px;
+}
+.office .brand {
+  gap: 10px;
+  font-size: 24px;
+  font-weight: 750;
+}
+.office .brand > svg {
+  width: 32px;
+  height: 32px;
+  color: #c6a052;
+}
+.office .rail {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  inset: 0 auto 0 0;
+  overflow: auto;
+  width: var(--side);
+  z-index: 12;
+  background: #082950;
+  color: white;
+  padding: 20px 13px;
+  gap: 4px;
+}
+.office .rail .brand {
+  padding: 6px 12px 23px;
+  color: white;
+}
+.office .rail small {
+  color: #b1c5dc;
+}
+.office .rail a,
+.office .rail button {
+  display: flex;
+  justify-content: flex-start;
+  gap: 12px;
+  border: 0;
+  padding: 12px 13px;
+  border-radius: 9px;
+  color: #ccdaeb;
+  font-size: 13px;
+  font-weight: 510;
+  line-height: 1.4;
+  min-height: 46px;
+  background: none;
+  flex-shrink: 0;
+}
+.office .rail a:hover,
+.office .rail button:hover {
+  background: #ffffff12;
+}
+.office .rail a.active {
+  color: white;
+  background: #17497e;
+  box-shadow: inset 3px 0 #d7b568;
+}
+.office .rail b,
+.office .bell b {
+  font-size: 11px;
+  color: white;
+  border-radius: 12px;
+  padding: 2px 7px;
+  background: #ffffff20;
+  margin-left: auto;
+}
+.office .rail > button {
+  margin-top: auto;
+}
+.office .desk {
+  margin-left: var(--side);
+}
+.office .bar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: white;
+  border-bottom: 1px solid var(--line);
+  height: 74px;
+  z-index: 6;
+  padding: 0 3%;
+  justify-content: flex-start;
+}
+.office .bar > button {
+  border: 0;
+}
+.office .quick {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #526e8b;
+}
+.office .quick input {
+  border: none;
+  margin: 0;
+  padding-left: 0;
+  max-width: 410px;
+}
+.office select.langPick {
+  width: 76px;
+  margin: 0;
+  padding: 6px 9px;
+}
+.office .bell {
+  position: relative;
+  width: 44px;
+  color: var(--navy);
+}
+.office .bell b {
+  background: #ad4b1e;
+  position: absolute;
+  right: -5px;
+  top: 0;
+}
+.office .person {
+  position: relative;
+}
+.office .person summary strong {
+  background: #e3effe;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  width: 41px;
+  height: 41px;
+}
+.office .person .box {
+  position: absolute;
+  top: 53px;
+  right: 0;
+  width: min(280px, 90vw);
+  box-shadow: 0 12px 40px #10284a28;
+}
+.office .work {
+  max-width: 1720px;
+  margin: auto;
+  padding: 22px 3% 70px;
+}
+.office .work > small a {
+  min-height: 25px;
+}
+.office .metric {
+  position: relative;
+  display: block;
+  color: #435e79;
+  font-weight: 540;
+  min-height: 153px;
+  transition: box-shadow 0.2s;
+  align-self: stretch;
+}
+.office .metric:hover {
+  box-shadow: 0 6px 20px #0a2a5514;
+}
+.office .metric strong {
+  display: block;
+  color: #0b3159;
+  font-size: 27px;
+  margin-top: 9px;
+}
+.office .metric svg:first-child {
+  background: #eaf3ff;
+  padding: 8px;
+  color: #1b65b8;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+}
+.office .metric:nth-child(3) svg:first-child,
+.office .tag.red {
+  background: #ffebea;
+  color: #9b2824;
+}
+.office .metric:last-child svg:first-child,
+.office .tag.green {
+  background: #e0f6ee;
+  color: #12674f;
+}
+.office .metric svg + svg {
+  position: absolute;
+  right: 17px;
+  top: 17px;
+  color: #8094ab;
+}
+.office .item {
+  padding: 12px 3px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  width: 100%;
+  text-align: left;
+  margin-top: 6px;
+}
+.office .meter {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 5px;
+  font-size: 12px;
+  margin-top: 14px;
+}
+.office .meter div {
+  grid-column: 1/-1;
+  background: #edf2f9;
+  border-radius: 6px;
+}
+.office .meter i {
+  height: 7px;
+  border-radius: 6px;
+  display: block;
+}
+.office .meter:hover {
+  color: #165da9;
+  background: #f1f6fd;
+}
+.office .tag {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  border-radius: 8px;
+  background: #e8f2ff;
+  color: #1556a4;
+  font-size: 12px;
+  font-weight: 570;
+  padding: 5px 9px;
+  margin: 2px;
+}
+.office .tag.grey {
+  background: #edf0f2;
+  color: #516077;
+}
+.office .tag.amber {
+  background: #fff3d9;
+  color: #85540c;
+}
+.office .tag.violet {
+  background: #f0eafa;
+  color: #664399;
+}
+.office .callout,
+.office .bubble {
+  border-radius: 10px;
+  background: #eef5ff;
+  color: #214c77;
+  padding: 14px;
+}
+.office .bubble {
+  background: #f4f6f9;
+}
+.office .month {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+.office .month button {
+  padding: 4px;
+  flex-direction: column;
+  gap: 0;
+}
+.office .month button.fresh {
+  background: #e1efff;
+}
+.office table {
+  width: 100%;
+  font-size: 12px;
+  margin-top: 14px;
+  table-layout: fixed;
+}
+.office td,
+.office th {
+  padding: 12px 6px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.office th {
+  background: #f1f6fa;
+  color: #4d6783;
+  font-weight: 600;
+}
+.office tr:hover {
+  background: #f8fbff;
+}
+.office button.flash {
+  position: fixed;
+  bottom: 20px;
+  right: 4%;
+  z-index: 25;
+  background: #092d55;
+  color: white;
+  box-shadow: 0 5px 20px #1234;
+  max-width: 90vw;
+}
+.office .rail .mobile {
+  display: none;
+}
+@media (min-width: 951px) {
+  .office.fold {
+    --side: 77px;
+  }
+  .office.fold .rail span,
+  .office.fold .rail b {
+    display: none;
+  }
+}
+@media (max-width: 1350px) {
+  .office thead {
+    display: none;
+  }
+  .office tbody {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+    gap: 14px;
+  }
+  .office table,
+  .office tr {
+    display: block;
+  }
+  .office tr {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 10px;
+  }
+  .office td {
+    display: grid;
+    grid-template-columns: 36% 1fr;
+    gap: 6px;
+    padding: 6px;
+  }
+  .office td:before {
+    content: attr(data-label);
+    color: #607188;
+  }
+  .office td a {
+    justify-content: flex-start;
+  }
+}
+@media (max-width: 1140px) {
+  .office .four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .office .workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 950px) {
+  .office .desk {
+    margin: 0;
+  }
+  .office .rail {
+    display: none;
+  }
+  .office.shown .rail,
+  .office .rail button.mobile {
+    display: flex;
+  }
+  .office button.veil {
+    position: fixed;
+    inset: 0;
+    background: #0718317d;
+    z-index: 11;
+    border: 0;
+  }
+}
+@media (max-width: 720px) {
+  .office .two,
+  .office .three {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .office .flow,
+  .office .four,
+  .office .two {
+    gap: 12px;
+  }
+  .office .bar {
+    gap: 5px;
+    padding: 0 12px;
+    height: 62px;
+  }
+  .office .person summary span,
+  .office .quick svg {
+    display: none;
+  }
+  .office .bar > button {
+    padding: 5px;
+  }
+  .office .box {
+    padding: 14px;
+  }
+  .office .work {
+    padding: 18px 12px 65px;
+  }
+  .office .metric {
+    font-size: 12px;
+    min-height: 134px;
+  }
+  .office .metric strong {
+    font-size: 23px;
+  }
+  .office .tools {
+    flex-wrap: wrap;
+  }
+  .office .quick input {
+    padding: 5px;
+  }
+  .office .filters {
+    grid-template-columns: 1fr 1fr;
+  }
+  .office input:not([type="checkbox"], [type="file"]),
+  .office textarea {
+    font-size: 16px;
+  }
+}
+
+.office .rail .brand img {
+  width: 34px;
+  filter: brightness(0) invert(1);
+}
+.office .brand img {
+  width: 36px;
+}
+
+.office :focus-visible {
+  outline: 3px solid #ba832a;
+  outline-offset: 3px;
+}
+.office .work {
+  overflow-wrap: anywhere;
+}
+.office summary {
+  cursor: pointer;
+  font-weight: 650;
+  color: #123a63;
+  padding: 5px;
+}
+.office details[open] > summary {
+  margin-bottom: 12px;
+}
+.office .kpis,
+.office .capacity {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.office .metric {
+  padding: 14px 16px;
+  min-height: 108px;
+  border-top: 3px solid #264e7d;
+}
+.office .metric:nth-child(3) {
+  border-color: #bc4345;
+}
+.office .metric:nth-child(4) {
+  border-color: #16836a;
+}
+.office .metric:nth-child(5) {
+  border-color: #c7a354;
+}
+.office .metric strong {
+  display: inline-block;
+  margin: 0 0 6px 12px;
+  vertical-align: middle;
+}
+.office .metric svg:first-child {
+  display: inline-block;
+  vertical-align: middle;
+}
+.office .metric strong:after {
+  content: "";
+  display: block;
+}
+.office .metric {
+  font-size: 13px;
+}
+.office .metric > span {
+  display: block;
+  margin-top: 6px;
+}
+.office details[open] svg {
+  transform: none;
+}
+.office .work .decision .completionDeadline {
+  background: none;
+  border: 0;
+  padding: 0;
+}
+.office .box .item {
+  padding: 10px 0;
+}
+.office .ringLayout {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 18px;
+  align-items: center;
+}
+.office .ring {
+  border-radius: 50%;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+}
+.office .ring strong {
+  width: 68%;
+  aspect-ratio: 1;
+  background: white;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 22px;
+}
+.office .capacity {
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+}
+.office .capacity > div {
+  background: #f1f5fb;
+  padding: 13px;
+  border-radius: 12px;
+}
+.office .occupancy {
+  height: 12px;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  margin: 14px 0;
+  background: #b7e6da;
+}
+.office .occupancy i {
+  background: #194573;
+}
+.office .occupancy i + i {
+  background: #d8b465;
+}
+.office .caseHead {
+  position: sticky;
+  top: 74px;
+  z-index: 4;
+  padding: 12px 18px;
+  box-shadow: 0 3px 12px #14305215;
+  border-left: 4px solid #c9a258;
+}
+.office .workspace * {
+  scroll-margin-top: 225px;
+}
+.office .lab fieldset {
+  border: 0;
+  margin-bottom: 14px;
+}
+.office .lab legend {
+  font-weight: bold;
+}
+.office .demoAccounts {
+  margin-top: 18px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.office .lab .tools {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+.office .bulkModal {
+  margin: auto;
+  padding: 24px;
+  max-height: 85dvh;
+  width: min(530px, 92vw);
+  border-radius: 18px;
+  color: #103254;
+}
+.office .bulkModal::backdrop {
+  background: #071f3e88;
+}
+.office .bulkModal p {
+  margin: 18px 0;
+}
+.office .tools button[aria-pressed="true"],
+.office .month button[aria-pressed="true"] {
+  background: #123d70;
+  color: white;
+}
+.office .month [aria-current="date"] {
+  box-shadow: inset 0 0 0 2px #be9137;
+}
+.office .month b {
+  background: #dbeafe;
+  border-radius: 12px;
+  color: #123d70;
+  padding: 0 5px;
+}
+.office .month small {
+  text-align: center;
+}
+.office .month button {
+  min-height: 48px;
+  padding: 2px;
+}
+.office .box .box {
+  box-shadow: none;
+}
+.office .mailDoc .box {
+  border: 0;
+  padding: 0;
+}
+@media (min-width: 1580px) {
+  .office .kpis {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+@media (max-width: 780px) {
+  .office .kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .office .ringLayout {
+    grid-template-columns: 1fr;
+  }
+  .office .ring {
+    width: 130px;
+    margin: 12px auto;
+  }
+  .office .metric {
+    padding: 10px;
+    min-height: 110px;
+  }
+  .office .caseHead {
+    top: 62px;
+    max-height: 26dvh;
+    overflow: auto;
+  }
+  .office .metric svg + svg {
+    display: none;
+  }
+  .office .metric strong {
+    margin: 0 0 6px 10px;
+  }
+  .office .month button {
+    font-size: 12px;
+    padding: 1px;
+  }
+}
+
+.office .localDate {
+  position: relative;
+  display: block;
+}
+.office .localDate input[type="text"] {
+  padding-right: 37px;
+}
+.office .localDate button {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  padding: 6px !important;
+  border: none !important;
+  min-height: 38px !important;
+}
+.office .localDate input.nativeDay {
+  pointer-events: none;
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  min-height: 1px;
+  height: 1px;
+  bottom: 0;
+  right: 0;
+  padding: 0;
+}
+.office .localDate small[role="alert"] {
+  color: #9a3134;
+}
+.office .month button {
+  position: relative;
+}
+.office .work .meter a {
+  justify-content: flex-start;
+  min-height: 28px;
+}
+.office .work .meter {
+  margin-top: 8px;
+}
+.office .decision small {
+  font-size: 13px;
+}
+.office .workspace meter {
+  width: 100%;
+  height: 12px;
+}
